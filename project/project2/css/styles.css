@@ -1,0 +1,161 @@
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+#title {
+  background-color: #8fdbf2;
+  overflow: hidden; 
+}
+
+h1 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: bold;
+  font-size: 3rem;
+  line-height: 1.5;
+  color: #fff;
+}
+
+h2 {
+  color: #fff;
+  font-family: 'Montserrat';
+  font-size: 1.5;
+  font-weight: bold;
+}
+
+h3 {
+  font-family: 'Montserrat';
+  font-weight: bold;
+}
+
+p{
+  color: #8f8f8f;
+}
+
+.container-fluid {
+  padding: 3% 15%;
+}
+
+.navbar {
+  padding: 0 0 4.5rem;
+}
+
+.navbar-brand {
+  font-family: 'Ubuntu';
+  font-size: 1.5rem;
+  font-family: bold;
+}
+
+.nav-item {
+  padding: 0 18px;
+}
+
+.nav-link {
+  font-family: 'Montserrat';
+  font-size: 1.2rem;
+}
+
+.download-button {
+  margin: 5% 3% 5% 0;
+}
+
+.title-image{
+  width: 60%;
+  transform: rotate(20deg);
+  position: absolute;
+}
+
+#cta {
+  background-color: #00bcd4; 
+  color: #fff;           
+  padding: 7% 15%;  
+  text-align: center;      
+}
+
+.cta-heading {
+  font-family: 'Montserrat';
+  font-weight: bold;
+  font-size: 3.5rem;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 1028px) {
+  #title{
+    text-align: center;
+  }
+  .title-image {
+    position: static;
+    transform: rotate(0);
+  }
+}
+
+#features {
+  padding: 7% 15%;     
+  text-align: center;
+  background-color: #fff;
+}
+
+.feature-box {
+  padding: 5%;  
+}
+
+.icon{
+  color: #ef8712;
+  margin-bottom: 1rem;
+}
+
+.icon:hover{
+  color: #8fdbf2;
+}
+
+#testimonials {
+  padding: 7% 15%;
+  text-align: center;
+  background-color: #ef8172;
+  color: #fff;
+}
+
+.carousel-item{
+  padding: 7% 15%;
+}
+
+.testimonial-image{
+  width: 10%;
+  border-radius: 100%; 
+  margin: 20px;
+}
+
+#press{
+  background-color: #ef8172;
+  text-align: center;
+}
+
+.press-logo{
+  width: 10%;
+  margin: 20px 20px 50px;
+}
+
+#pricing {
+  padding: 100px;
+}
+
+.pricing-header {
+  color: #000;
+}
+
+.pricing-column {
+  padding: 3% 2%;
+}
+
+#footer {
+  padding: 2% 15%;
+  text-align: center;
+  background-color: #fff;
+  color: #8f8f8f;
+}
+
+.social-icon{
+  margin: 20px 10px;
+}
+
+/* COGS3 studyBuddy specific styles go here. */
